@@ -36,7 +36,7 @@ Java, Swing, JDBC, MySQL, sockets, Git/GitHub
 
 ## Team
 
-Built as a team project by Lars Ponikvar, Rpedreros91, Anthony Kerr, Roni Akuffo and Niyo White.
+Built as a team project by Lars, Ryan, Niyo, Anthony and Roni.
 
 Original repository: https://github.com/laars3/VCRTS
 
